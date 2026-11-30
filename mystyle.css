@@ -5,3 +5,11 @@ h1 {
 .text_red{
     color: brown;
 }
+
+.box {
+    width: : 200px;
+    paddding : 20px;
+    border : 5px solid navy;
+    margin : 15x;
+    background-color : lightblue;
+}
